@@ -59,8 +59,9 @@ service mailhog start
 ```
 
 #### Docker
-[Run it from Docker Hub](https://registry.hub.docker.com/r/mailhog/mailhog/) or using the provided [Dockerfile](Dockerfile)
-
+```bash
+docker compose up --build
+```
 ### Configuration
 
 Check out how to [configure MailHog](/docs/CONFIG.md), or use the default settings:
